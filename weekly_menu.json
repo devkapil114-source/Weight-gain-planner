@@ -1,0 +1,58 @@
+{
+  "Monday": [
+    "oats + milk + banana",
+    "apple + almonds",
+    "roti + mixed daal + salad",
+    "plain dahi",
+    "chicken karahi + rice + vegetables",
+    "milk (optional)"
+  ],
+  "Tuesday": [
+    "egg + roti + cucumber",
+    "banana",
+    "chana + roti + salad",
+    "lassi + roasted chana",
+    "fish + rice + vegetables",
+    "seasonal fruit (optional)"
+  ],
+  "Wednesday": [
+    "plain paratha + dahi",
+    "apple + peanuts",
+    "rice + daal + salad",
+    "milk",
+    "vegetable curry + roti + boiled egg",
+    "dates (optional)"
+  ],
+  "Thursday": [
+    "oats + milk + dates",
+    "seasonal fruit",
+    "chicken + roti + salad",
+    "plain dahi + roasted chana",
+    "daal + rice + cooked vegetables",
+    "milk (optional)"
+  ],
+  "Friday": [
+    "boiled eggs + roti + tomato",
+    "banana + almonds",
+    "chana pulao + raita",
+    "apple",
+    "fish or chicken + roti + salad",
+    "plain yogurt (optional)"
+  ],
+  "Saturday": [
+    "dahi + oats + fruit",
+    "roasted chana",
+    "daal mash + roti + salad",
+    "lassi",
+    "chicken vegetable rice",
+    "seasonal fruit (optional)"
+  ],
+  "Sunday": [
+    "vegetable omelette + roti",
+    "banana",
+    "homemade chicken pulao + raita",
+    "peanuts + fruit",
+    "mixed vegetable curry + daal + roti",
+    "milk (optional)"
+  ]
+}
