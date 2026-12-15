@@ -22,7 +22,7 @@ APP_VERSION = "2.0.0"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
 GROQ_MODEL_DEFAULT = "llama-3.3-70b-versatile"
-GEMINI_MODEL_DEFAULT = "gemini-2.5-flash"
+GEMINI_MODEL_DEFAULT = "gemini-2.0-flash"
 
 # Approximate values for the stated household serving. Values vary by recipe,
 # cooking method, brand and portion. These are educational reference estimates.
