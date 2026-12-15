@@ -13,8 +13,8 @@ APP_VERSION = "2.1.0"
 DATA_DIR = Path(__file__).parent / "data"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
-GROQ_MODEL_DEFAULT = "llama-3.3-70b-versatile"
-GEMINI_MODEL_DEFAULT = "gemini-2.5-flash"
+GROQ_MODEL_DEFAULT = "llama-3.1-8b-instant"
+GEMINI_MODEL_DEFAULT = "gemini-2.0-flash"
 
 
 def load_json(filename: str, fallback: Any) -> Any:
