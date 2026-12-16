@@ -1,2 +1,5 @@
-streamlit>=1.38,<2.0
-reportlab>=4.0,<5.0
+streamlit
+requests
+streamlit-lottie
+streamlit-extras
+streamlit-option-menu
